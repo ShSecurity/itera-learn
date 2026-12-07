@@ -4,7 +4,7 @@
 
 Aprende a estimar errores, comprobar la precisión de tus resultados y entender cómo se comportan los métodos iterativos. ITERA reúne teoría, ejemplos y práctica en el navegador.
 
-**[Entrar al portal en GitHub Pages](https://suarezsh.github.io/itera-learn/)** · [Abrir el Módulo 1](https://suarezsh.github.io/itera-learn/modulo-1/)
+**[Entrar al portal en GitHub Pages](https://shsecurity.github.io/itera-learn/)** · [Abrir el Módulo 1](https://shsecurity.github.io/itera-learn/modulo-1/)
 
 ![Gráfico animado de convergencia lineal. El error comienza en 1 y se reduce a la mitad en cada iteración hasta llegar a 1/32.](assets/convergencia.svg)
 
@@ -14,14 +14,14 @@ Los ocho módulos están disponibles. Se conserva el temario, el selector de mó
 
 | Capítulo | Temas | Laboratorio | Examen / aprobación |
 | --- | --- | --- | --- |
-| [2 · Ecuaciones no lineales](https://suarezsh.github.io/itera-learn/modulo-2/) | 12 | Bisección, regla falsa, Newton, secante, punto fijo, Bairstow, Müller y sistemas | 36 / 24 |
-| [3 · Sistemas lineales](https://suarezsh.github.io/itera-learn/modulo-3/) | 8 | Matrices, condición, eliminación, iterativos, LU, Cholesky, Thomas, potencia, QR y SVD | 24 / 16 |
-| [4 · Ajuste e interpolación](https://suarezsh.github.io/itera-learn/modulo-4/) | 8 | Estadísticos, regresiones, QR/SVD, Newton, Lagrange y splines | 24 / 16 |
-| [5 · Integración y diferenciación](https://suarezsh.github.io/itera-learn/modulo-5/) | 7 | Newton-Cotes, Romberg, cuatro familias gaussianas, integrales múltiples y derivadas | 21 / 14 |
+| [2 · Ecuaciones no lineales](https://shsecurity.github.io/itera-learn/modulo-2/) | 12 | Bisección, regla falsa, Newton, secante, punto fijo, Bairstow, Müller y sistemas | 36 / 24 |
+| [3 · Sistemas lineales](https://shsecurity.github.io/itera-learn/modulo-3/) | 8 | Matrices, condición, eliminación, iterativos, LU, Cholesky, Thomas, potencia, QR y SVD | 24 / 16 |
+| [4 · Ajuste e interpolación](https://shsecurity.github.io/itera-learn/modulo-4/) | 8 | Estadísticos, regresiones, QR/SVD, Newton, Lagrange y splines | 24 / 16 |
+| [5 · Integración y diferenciación](https://shsecurity.github.io/itera-learn/modulo-5/) | 7 | Newton-Cotes, Romberg, cuatro familias gaussianas, integrales múltiples y derivadas | 21 / 14 |
 
 Cada tema incluye objetivos, teoría, ejemplo resuelto, criterio o fórmula, errores frecuentes, laboratorio con tabla y procedimientos, práctica en tres niveles, código Python de referencia y tres preguntas propuestas. Las pistas de las opciones incorrectas no revelan la respuesta correcta. Se permite practicar respuestas escritas cuando la pregunta es numérica.
 
-El avance se guarda en claves distintas por módulo (`itera-m2` a `itera-m5`), con exportación/importación JSON y reinicio confirmado. Cada examen tiene tres preguntas por tema y se aprueba con dos tercios de aciertos. Los módulos 6 al 8 también están disponibles, descritos a continuación. Los módulos 1 y 2 incluyen videos propios.
+El avance se guarda en claves distintas por módulo (`itera-m2` a `itera-m5`), con exportación/importación JSON y reinicio confirmado. Cada examen tiene tres preguntas por tema y se aprueba con dos tercios de aciertos. Los módulos 6 al 8 también están disponibles, descritos a continuación. Cada módulo incluye su video en MP4.
 
 La web usa solo archivos estáticos y sus bibliotecas locales; los ejemplos Python con NumPy/SciPy son referencias de estudio y no dependencias de ejecución de la web. Consulta [alcance y comprobaciones](docs/modulos-2-al-5.md).
 
@@ -54,7 +54,7 @@ El desplegable del encabezado permite cambiar entre los ocho módulos. Puedes es
 - **Cinco calculadoras interactivas** con gráficos para redondeo, error absoluto y relativo, cifras significativas, propagación y convergencia.
 - **Ejercicios con variantes**. Los ejercicios numéricos generan nuevos datos y recalculan sus respuestas. Las alternativas cambian de orden.
 - **Examen de 24 preguntas** con selección y respuestas numéricas escritas. Se aprueba con 16 aciertos o más.
-- **Recursos de acceso libre**. Puedes abrir el [video](https://suarezsh.github.io/itera-learn/modulo-1/#video) y el [formulario de errores numéricos](https://suarezsh.github.io/itera-learn/modulo-1/#formulas) en cualquier momento.
+- **Recursos de acceso libre**. Puedes abrir el [video](https://shsecurity.github.io/itera-learn/modulo-1/#video) y el [formulario de errores numéricos](https://shsecurity.github.io/itera-learn/modulo-1/#formulas) en cualquier momento.
 
 ## Ejecutar en local
 
@@ -64,7 +64,7 @@ El portal usa HTML, CSS y JavaScript. Desde la carpeta del repositorio, inicia u
 python -m http.server 8000
 ```
 
-Abre el [portal local](http://localhost:8000/). La página guarda el progreso en el navegador. Se requiere conexión a internet para cargar las bibliotecas externas y el video de YouTube.
+Abre el [portal local](http://localhost:8000/). La página guarda el progreso en el navegador. Los videos MP4 y las bibliotecas se sirven desde el mismo sitio.
 
 ## Mejoras del módulo 1
 
@@ -74,7 +74,7 @@ Abre el [portal local](http://localhost:8000/). La página guarda el progreso en
 - Explicaciones de las calculadoras y diagnóstico del examen por tema. Las preguntas de redondeo exigen el resultado solicitado; las demás respuestas escritas aceptan un error relativo de 0.05 %, anunciado al responder.
 - Resumen del módulo y referencias de Cornell y NIST en el formulario.
 - CSS y lógica separados en `modulo.css`, `modulo.js` y `mejoras.js`.
-- KaTeX, Chart.js, Prism y Font Awesome se sirven localmente. Las fuentes web usan las alternativas del sistema si falla la red. El video sigue requiriendo internet. No hay caché para abrir una página no cargada sin servidor ni conexión.
+- KaTeX, Chart.js, Prism y Font Awesome se sirven localmente. Las fuentes web usan las alternativas del sistema si falla la red. No hay caché para abrir una página no cargada sin servidor ni conexión.
 
 ## Verificación
 
@@ -109,8 +109,6 @@ Los nuevos cuestionarios incluyen preguntas adicionales de procedimientos e inte
 
 En «Guardar / recuperar progreso» se exporta un respaldo JSON, se importa con validación y confirmación, o se reinicia con confirmación. Solo se modifica el almacenamiento del módulo 1. Los respaldos se procesan localmente y no se envían a un servidor. Es una herramienta de autoaprendizaje: el archivo de progreso no es una certificación verificable de resultados.
 
-El video propio está en producción y queda fuera de esta actualización. El recurso audiovisual externo existente se conserva.
-
 Detalles de la revisión y límites: `docs/revision-modulo-1.md`.
 
 Los temas ya aprobados permiten «Practicar otra evaluación» con el banco ampliado sin perder su marca de avance. Los respaldos conservan esas marcas aunque la nueva práctica todavía no esté resuelta.
@@ -121,13 +119,13 @@ Se completaron las secciones que ya figuraban en el portal, conservando orden, n
 
 | Capítulo | Temas | Herramientas principales | Examen / aprobación |
 | --- | --- | --- | --- |
-| [6 · Ecuaciones diferenciales](https://suarezsh.github.io/itera-learn/modulo-6/) | 7 | Euler, Heun, Taylor 2, RK4/RK45, sistemas, Adams/Milne, Euler implícito, disparo, diferencias finitas y tres tipos de EDP | 21 / 14 |
-| [7 · Optimización](https://suarezsh.github.io/itera-learn/modulo-7/) | 6 | Sección dorada, Newton, gradiente, Gauss-Newton, Levenberg-Marquardt y simplex | 18 / 12 |
-| [8 · Implementación y validación](https://suarezsh.github.io/itera-learn/modulo-8/) | 4 | Bits binary64, suma decimal exacta, cancelación, sumas compensadas, refinamiento y Monte Carlo reproducible | 12 / 8 |
+| [6 · Ecuaciones diferenciales](https://shsecurity.github.io/itera-learn/modulo-6/) | 7 | Euler, Heun, Taylor 2, RK4/RK45, sistemas, Adams/Milne, Euler implícito, disparo, diferencias finitas y tres tipos de EDP | 21 / 14 |
+| [7 · Optimización](https://shsecurity.github.io/itera-learn/modulo-7/) | 6 | Sección dorada, Newton, gradiente, Gauss-Newton, Levenberg-Marquardt y simplex | 18 / 12 |
+| [8 · Implementación y validación](https://shsecurity.github.io/itera-learn/modulo-8/) | 4 | Bits binary64, suma decimal exacta, cancelación, sumas compensadas, refinamiento y Monte Carlo reproducible | 12 / 8 |
 
 Los tres incluyen teoría, objetivos, ejemplos, preguntas con pistas sin revelar la correcta, práctica por nivel, respuesta escrita, examen equilibrado, referencias y respaldo JSON. Se guarda avance en `itera-m6`, `itera-m7` e `itera-m8` sin afectar otros módulos. Se incorporaron 36 opciones nuevas de laboratorio; las tres requieren únicamente los archivos estáticos locales para calcular.
 
-El capítulo 6 sigue el libro base, con ampliaciones ya previstas en el portal. Los capítulos 7 y 8 son complementarios y se identifican así: no se presentan como capítulos de ese libro. El video propio continúa fuera de esta implementación.
+El capítulo 6 sigue el libro base, con ampliaciones ya previstas en el portal. Los capítulos 7 y 8 son complementarios y se identifican así: no se presentan como capítulos de ese libro.
 
 Límites, referencias y pruebas: [capítulos 6 al 8](docs/modulos-6-al-8.md).
 
@@ -149,7 +147,7 @@ Con un servidor local en el puerto 8000, `npm run test:home:browser` verifica pr
 
 ## Publicación
 
-GitHub Pages se publica con `.github/workflows/pages.yml` desde `main`. El flujo copia la portada, los ocho módulos, recursos, libros y videos a la raíz del artefacto; no ejecuta Jekyll. En Settings → Pages, la fuente debe ser **GitHub Actions**. El resultado de cada publicación se consulta en [Actions](https://github.com/Suarezsh/itera-learn/actions/workflows/pages.yml).
+GitHub Pages se publica con `.github/workflows/pages.yml` desde `main`. El flujo copia la portada, los ocho módulos, recursos, libros y videos a la raíz del artefacto; no ejecuta Jekyll. En Settings → Pages, la fuente debe ser **GitHub Actions**. El resultado de cada publicación se consulta en [Actions](https://github.com/ShSecurity/itera-learn/actions/workflows/pages.yml).
 
 
 ## Revisión de observaciones del Grupo 3 (19/11/2026)
