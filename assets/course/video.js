@@ -2,6 +2,19 @@
   const player = document.querySelector('#module-video');
   if (!player) return;
 
+  const source = player.querySelector('source');
+  if (location.hostname === 'shsecurity.github.io' && source) {
+    const name = new URL(source.src).pathname.split('/').pop();
+    if (['Modulo_01.mp4', 'Modulo_07.mp4'].includes(name)) {
+      // Serve these two files from the repository when the Pages CDN stalls.
+      const url = 'https://raw.githubusercontent.com/ShSecurity/itera-learn/main/videos/' + name;
+      source.src = url;
+      for (const link of player.closest('section').querySelectorAll('a[href$=".mp4"]')) {
+        link.href = url;
+      }
+    }
+  }
+
   const section = player.closest('section');
   const status = document.createElement('p');
   status.setAttribute('role', 'status');
@@ -25,7 +38,7 @@
     if (!player.error) showStatus('');
   });
   player.addEventListener('error', mediaError);
-  player.querySelector('source')?.addEventListener('error', mediaError);
+  source?.addEventListener('error', mediaError);
   window.addEventListener('hashchange', () => {
     if (section.hidden) player.pause();
   });
