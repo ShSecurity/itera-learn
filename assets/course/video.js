@@ -8,7 +8,7 @@
     if (['Modulo_01.mp4', 'Modulo_07.mp4'].includes(name)) {
       // Serve these two files from the repository when the Pages CDN stalls.
       const url = 'https://raw.githubusercontent.com/ShSecurity/itera-learn/main/videos/' + name;
-      source.src = url;
+      player.src = url;
       for (const link of player.closest('section').querySelectorAll('a[href$=".mp4"]')) {
         link.href = url;
       }
