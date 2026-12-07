@@ -23,10 +23,10 @@ def main(site):
                 "ffmpeg", "-nostdin", "-hide_banner", "-loglevel", "error", "-y",
                 "-i", str(ROOT / "videos" / f"{name}.mp4"),
                 "-map", "0:v:0", "-map", "0:a:0", "-c", "copy",
-                "-hls_time", "4", "-hls_playlist_type", "vod",
+                "-hls_time", "12", "-hls_playlist_type", "vod",
                 "-hls_flags", "independent_segments",
                 "-hls_segment_type", "fmp4",
-                "-hls_segment_filename", "segment-%04d.m4s", "index.m3u8",
+                "-hls_segment_filename", "segment-%04d.mp4", "index.m3u8",
             ],
             cwd=stream,
             check=True,
@@ -37,7 +37,7 @@ def main(site):
         script = b'video.js" defer'
         if html.count(script) != 1:
             raise ValueError(f"Expected one video script in {page}")
-        page.write_bytes(html.replace(script, b'video.js?v=hls-1" defer data-streaming'))
+        page.write_bytes(html.replace(script, b'video.js?v=hls-2" defer data-streaming'))
 
 
 if __name__ == "__main__":
