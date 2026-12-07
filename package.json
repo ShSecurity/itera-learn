@@ -10,6 +10,7 @@
     "test:review": "node tests/review.browser.test.cjs && node tests/ode-review.browser.test.cjs && node tests/review-labs.browser.test.cjs"
   },
   "devDependencies": {
+    "hls.js": "1.7.4",
     "jsdom": "^29.0.0",
     "playwright": "^1.58.0"
   }

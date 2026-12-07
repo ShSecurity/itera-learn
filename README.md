@@ -147,7 +147,7 @@ Con un servidor local en el puerto 8000, `npm run test:home:browser` verifica pr
 
 ## Publicación
 
-GitHub Pages se publica con `.github/workflows/pages.yml` desde `main`. El flujo copia la portada, los ocho módulos, recursos, libros y videos a la raíz del artefacto; no ejecuta Jekyll. En Settings → Pages, la fuente debe ser **GitHub Actions**. El resultado de cada publicación se consulta en [Actions](https://github.com/ShSecurity/itera-learn/actions/workflows/pages.yml).
+GitHub Pages se publica con `.github/workflows/pages.yml` desde `main`. El flujo copia la portada, los módulos, los recursos y los libros al artefacto estático. FFmpeg genera listas HLS y segmentos de video desde los MP4 del repositorio sin recodificarlos. El reproductor público carga la biblioteca y los segmentos al iniciar la reproducción, y ofrece el MP4 como alternativa. El servidor local básico conserva la reproducción directa de los MP4. En Settings → Pages, la fuente debe ser **GitHub Actions**. El resultado de cada publicación se consulta en [Actions](https://github.com/ShSecurity/itera-learn/actions/workflows/pages.yml).
 
 
 ## Revisión de observaciones del Grupo 3 (19/11/2026)
